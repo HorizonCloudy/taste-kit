@@ -6,10 +6,10 @@
 
 ## 安装
 
-在 Cortico 的扩展工作区里链接本目录（保留 taste-kit 的目录结构）：
+在 Cortico 的扩展工作区里链接本目录（保留 taste-kit 的目录结构，把 `<taste-kit>` 换成你的实际路径）：
 
 ```sh
-pnpm add --offline --ignore-scripts "file:E:/Users/54301/Downloads/taste-kit/coo/cortico-world-taste"
+pnpm add --offline --ignore-scripts "file:<taste-kit>/coo/cortico-world-taste"
 ```
 
 重启 Coo，在「World 总览」加载「Taste · 人味配置包」。

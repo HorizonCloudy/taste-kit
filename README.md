@@ -34,10 +34,10 @@ node bin/taste.js compose demo.zip --scene group --state state.json
 
 `package.json` 的 `dsh.client` 声明了 web 客户端半边。宿主半边注册 5 个工具（`taste_validate`、`taste_inspect`、`taste_convert`、`taste_generate`、`taste_export`）和只读路由 `GET /taste`，客户端半边注册一个 `settings.section` 设置卡。
 
-安装到 DSH（会改运行实例的插件树，先确认）：
+安装到 DSH（会改运行实例的插件树，先确认）。在 taste-kit 目录里执行：
 
 ```sh
-dsh plugin add E:/Users/54301/Downloads/taste-kit
+dsh plugin add .
 ```
 
 ## Coo 侧 World 扩展
