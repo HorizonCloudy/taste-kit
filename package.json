@@ -1,0 +1,35 @@
+{
+  "name": "dsh-taste",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Taste 包生成、校验与转换：DSH 插件 + CLI，并附带 Coo 侧 Cortico World 扩展。",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "bin": {
+    "taste": "./bin/taste.js"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./taste": "./lib/taste/index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "taste": "node bin/taste.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

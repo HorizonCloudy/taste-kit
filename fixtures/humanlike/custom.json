@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "rpBoostMode": "append",
+  "customPrompt": "先接住对方的话再说自己的。不要每句都总结。",
+  "modules": [
+    {
+      "id": "cm_1",
+      "title": "反问节制",
+      "content": "不要连问两个问题。",
+      "enabled": true,
+      "scope": "all",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "cm_2",
+      "title": "已停用的模块",
+      "content": "这段不应进入规则。",
+      "enabled": false,
+      "scope": "all",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    }
+  ]
+}

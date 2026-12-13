@@ -1,0 +1,22 @@
+{
+  "name": "cortico-world-taste",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Taste 人味配置包 World：导入 / 导出 / 校验 TASTE.zip，并把按场景拼装的结果交给提示词模板。",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "files": ["src", "dist/panel.js", "describe.json", "README.md"],
+  "scripts": {
+    "describe:local": "node scripts/describe.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "tags": ["im", "companion", "internal-state", "sensitive-data"],
+    "describe": "describe.json",
+    "webUiClient": "dist/panel.js"
+  }
+}

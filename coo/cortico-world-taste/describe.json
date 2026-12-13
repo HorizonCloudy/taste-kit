@@ -1,0 +1,102 @@
+{
+  "tools": [
+    {
+      "name": "taste_validate",
+      "description": "校验一个 TASTE.zip 是否符合 taste-v1 规范。只读。",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "TASTE.zip 的路径"
+          }
+        }
+      }
+    },
+    {
+      "name": "taste_inspect",
+      "description": "概览一个 TASTE.zip：逐段字数、常驻或按场景、透明字段与删除方式。只读。",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "TASTE.zip 的路径"
+          }
+        }
+      }
+    },
+    {
+      "name": "taste_import",
+      "description": "把一个 TASTE.zip 或可转换的来源（flos 四件套 / 旧人味包 / 散装语料）导入到本 World 的包仓库。",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "TASTE.zip 或来源路径"
+          },
+          "name": {
+            "type": "string",
+            "description": "可选的包名（不含 .zip）"
+          }
+        }
+      }
+    },
+    {
+      "name": "taste_export",
+      "description": "把当前人味配置导出成 Taste 包；口风只输出统计，不复制聊天原文。",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "可选的包名"
+          }
+        }
+      }
+    },
+    {
+      "name": "taste_compose",
+      "description": "按场合拼装指定（或当前）Taste 包，返回本轮提示词文本。",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "packageName": {
+            "type": "string",
+            "description": "包名，省略用配置里的当前包"
+          },
+          "scene": {
+            "type": "string",
+            "enum": [
+              "private",
+              "group",
+              "work"
+            ],
+            "description": "场合"
+          },
+          "state": {
+            "type": "object",
+            "description": "state 模板的占位符值"
+          }
+        }
+      }
+    }
+  ],
+  "events": [],
+  "prompts": []
+}
